@@ -36,9 +36,9 @@ Proyek ini dikembangkan sebagai implementasi sistem operasional jaringan dan pem
 
 ## 🛠️ Teknologi yang Digunakan (Tech Stack)
 
-* **Backend Framework:** Laravel 11 (PHP 8.2+)
-* **Frontend UI:** Blade Templating, Tailwind CSS
-* **Database Engine:** MySQL / MariaDB
+* **Backend Framework:** Laravel 12 (PHP 8.2+)
+* **Frontend UI:** Blade Templating, Tailwind CSS 4, Vite
+* **Database Engine:** SQLite (bawaan `.env.example`) · MySQL / MariaDB (opsional)
 * **Otentikasi & Keamanan:** Laravel Session Auth, Role-Based Access Control (RBAC), Bcrypt Hash
 
 ---
@@ -50,3 +50,13 @@ Proyek ini dikembangkan sebagai implementasi sistem operasional jaringan dan pem
 3. **Pelanggan (Customer):** Akses dashboard mandiri (ringkasan paket aktif & jatuh tempo), portal aduan Helpcare, serta transaksi pembayaran tagihan.
 
 ---
+
+---
+
+## 🚀 Cara Menjalankan
+
+Lihat [README utama](../README.md#-cara-menjalankan) untuk langkah instalasi lengkap (clone, `composer install`, `cp .env.example .env`, `php artisan key:generate`, `php artisan migrate --seed`, `npm run build`, `php artisan serve`).
+
+## 📄 Lisensi
+
+Dirilis di bawah [Lisensi MIT](../LICENSE).
